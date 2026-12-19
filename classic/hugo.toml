@@ -1,11 +1,11 @@
-baseurl = "https://example.com"
+baseurl = "https://eugeniajhv.github.io/"
 enableEmoji = true
 footnotereturnlinkcontents = "↩"
 googleAnalytics = ""
 ignoreFiles = ["\\.Rmd$", "_files$", "_cache$"]
 locale = "en-us"
 theme = "hugo-classic"
-title = "Classic"
+title = "Eugenia Holley-Vance"
 
 [markup.goldmark.renderer]
 unsafe = true
@@ -41,4 +41,4 @@ url = "/index.xml"
 [params]
 custom_css = ["css/theme-override.css"]
 description = "A simple, minimal blog for those who love text."
-footer = "Open-Source | [Github](https://github.com/goodroot/hugo-classic) | [Keybase](https://keybase.io/goodroot)"
+footer = "This Hugo theme is Open-Source | [Github](https://github.com/goodroot/hugo-classic) | [Keybase](https://keybase.io/goodroot)"
