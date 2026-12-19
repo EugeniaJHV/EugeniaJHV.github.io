@@ -1,10 +1,10 @@
-baseurl = "https://eugeniajhv.github.io/classic/"
+baseurl = 'https://eugeniajhv.github.io/classic/'
 enableEmoji = true
 footnotereturnlinkcontents = "↩"
 googleAnalytics = ""
 ignoreFiles = ["\\.Rmd$", "_files$", "_cache$"]
-locale = "en-us"
-theme = "hugo-classic"
+locale = 'en-us'
+theme = 'hugo-classic'
 title = "Eugenia Holley-Vance"
 
 [markup.goldmark.renderer]
