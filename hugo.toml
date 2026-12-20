@@ -1,0 +1,4 @@
+baseURL = 'https://eugeniajhv.github.io/'
+locale = 'en-us'
+title = 'Eugenia Holley-Vance'
+theme = 'hugo-xmin'
