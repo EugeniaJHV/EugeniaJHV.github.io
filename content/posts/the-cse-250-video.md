@@ -2,8 +2,7 @@
 date = '2026-04-03T04:03:17-05:00'
 draft = false
 title = 'The CSE250 Search Algorithms Video'
-tags = ["CSE250", "Data Structures","Video", "Search Algorithms"]
-categories = ["CSE250", "Gina's Declassified"]
+tags = ["CSE250", "Data Structures","Video", "Search Algorithms", "Gina's Declassified"]
 weight = 10
 +++
 ![Gina's Declassified: CS Survival Guide](../images/ginas-declassified-assets/CS-survival-guide.png)

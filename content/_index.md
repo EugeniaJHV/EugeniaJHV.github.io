@@ -7,7 +7,7 @@ description: "Electrical Engineering student at The University at Buffalo"
 
 ### Electrical Engineering student at The University at Buffalo
 
-Hello all, my name is Eugenia, and I'm currently a student at The Univeristy at Buffalo pursuing an Electrical Engineering B.S. and a Computer Science B.S.
+Hello all, my name is Eugenia, and I'm currently a student at The University at Buffalo pursuing an Electrical Engineering B.S. and a Computer Science B.S.
 
 As of right now, I'm doing a co-op with L3Harris Technologies in Test Engineering.
 

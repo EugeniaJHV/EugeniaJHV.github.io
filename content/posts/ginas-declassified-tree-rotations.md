@@ -2,8 +2,7 @@
 date = '2026-04-03T04:03:17-05:00'
 draft = false
 title = "Gina's Declassified: Tree Rotations"
-tags = ["CSE250", "Data Structures", "Tree Rotations"]
-categories = ["CSE250", "Gina's Declassified"]
+tags = ["CSE250", "Data Structures", "Tree Rotations", "Gina's Declassified"]
 weight = 10
 +++
 ![Gina's Declassified: CS Survival Guide](../images/ginas-declassified-assets/CS-survival-guide.png)
