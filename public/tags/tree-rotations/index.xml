@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Tree Rotations on Eugenia Holley-Vance</title>
+		<link>http://localhost:1313/tags/tree-rotations/</link>
+		<description>Recent content in Tree Rotations on Eugenia Holley-Vance</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 03 Apr 2026 04:03:17 -0500</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/tree-rotations/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Gina&#39;s Declassified: Tree Rotations</title>
+				<link>http://localhost:1313/posts/ginas-declassified-tree-rotations/</link>
+				<pubDate>Fri, 03 Apr 2026 04:03:17 -0500</pubDate>
+				<guid>http://localhost:1313/posts/ginas-declassified-tree-rotations/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;../images/ginas-declassified-assets/CS-survival-guide.png&#34; alt=&#34;Gina’s Declassified: CS Survival Guide&#34;&gt;&#xA;Every semester, without fail, I get dozens of questions about tree rotations. It gets confusing to keep track of the direction of the rotation and the steps to reorganize the tree afterwards. It doesn’t help that we don’t spend too much time covering it in class either. This post seeks to make understanding tree rotations, their uses, and their algorithms just a little bit easier!&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

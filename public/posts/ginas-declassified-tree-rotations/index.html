@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gina&#39;s Declassified: Tree Rotations | Eugenia Holley-Vance</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/fonts.css" />
+    
+  </head>
+
+  <body>
+    <nav>
+    <ul class="menu">
+      
+      <li><a href="/">Home</a></li>
+      
+      <li><a href="/about/">About</a></li>
+      
+      <li><a href="/categories/">Categories</a></li>
+      
+      <li><a href="/tags/">Tags</a></li>
+      
+      <li><a href="/index.xml">Subscribe</a></li>
+      
+    </ul>
+    <hr/>
+    </nav>
+
+<div class="article-meta">
+<h1><span class="title">Gina&rsquo;s Declassified: Tree Rotations</span></h1>
+
+<h2 class="date">2026/04/03</h2>
+</div>
+
+<main>
+<p><img src="../images/ginas-declassified-assets/CS-survival-guide.png" alt="Gina’s Declassified: CS Survival Guide">
+Every semester, without fail, I get dozens of questions about tree rotations. It gets confusing to keep track of the direction of the rotation and the steps to reorganize the tree afterwards. It doesn’t help that we don’t spend too much time covering it in class either. This post seeks to make understanding tree rotations, their uses, and their algorithms just a little bit easier!</p>
+<p>This post assumes familiarity with Binary Search Trees <sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> <sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup> <sup id="fnref:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup> and AVL constraints <sup id="fnref:4"><a href="#fn:4" class="footnote-ref" role="doc-noteref">4</a></sup> <sup id="fnref:5"><a href="#fn:5" class="footnote-ref" role="doc-noteref">5</a></sup>. If you’re unfamiliar with either, then I recommend brushing up on those concepts before jumping into tree rotations. Before we start, it’s important to note that tree rotations happen sparingly, and you’d only perform a rotation if a subtree is unbalanced. Otherwise, if your tree is balanced, there’s no reason to do a tree rotation, and doing so might actually cause more problems. With that out of the way, let’s get started!</p>
+<p>Let’s start with a Binary Search Tree. Since tree rotations are a way to balance our search tree, we’ll make sure that our binary search tree is unbalanced. Since there are different ways to balance search trees <sup id="fnref:6"><a href="#fn:6" class="footnote-ref" role="doc-noteref">6</a></sup>, our goal will be for our tree to adhere to AVL balance constraints. Let’s look at the example below:</p>
+<p><img src="../images/tree-rotations/figure1.png" alt="Figure 1"></p>
+<h4 id="figure-1-a-balanced-avl-bst">Figure 1: A balanced AVL BST.</h4>
+<p>Let’s say we remove Node F. Now our tree looks like this:</p>
+<p><img src="../images/tree-rotations/figure2.png" alt="Figure 2" title="Figure 2"></p>
+<h4 id="figure-2-our-tree-from-figure-1-with-node-f-removed">Figure 2: Our tree from Figure 1, with Node F removed.</h4>
+<p>Since this is an AVL tree, the balance factor of Node F’s ancestors has changed, which causes Node C to have a balance factor of +2. Before removing Node F, Node C had a balance factor of +1. We’ll have to rebalance our tree in order for it to adhere to AVL constraints. This is where tree rotations come in!</p>
+<hr>
+<h2 id="our-special-rotation-algorithm">Our Special Rotation Algorithm:</h2>
+<p>We’ll need to rotate Node F’s parent, Node C, the node with the +2 balance factor, over to the left.</p>
+<p><img src="../images/tree-rotations/figure3.png" alt="Figure 3"></p>
+<h4 id="figure-3-our-tree-from-figure-2-but-now-were-preparing-for-a-left-rotation-around-node-c">Figure 3: Our tree from Figure 2, but now we’re preparing for a left rotation around Node C.</h4>
+<p>A leftward rotation will allow for Node C’s right child, Node G, to become the parent of that entire subtree, while Node C becomes the new left child of Node G <sup id="fnref:7"><a href="#fn:7" class="footnote-ref" role="doc-noteref">7</a></sup>. Node H becomes the right child of Node C. This preserves the ordering of the BST, since we want to make sure we maintain those constraints as well (a value smaller than the parent goes to the left, while a value bigger than the parent goes to the right).</p>
+<p><img src="../images/tree-rotations/figure4.png" alt="Figure 4"></p>
+<h4 id="figure-4-our-new-avl-tree-after-rotating-around-node-c">Figure 4: Our new AVL tree after rotating around Node C.</h4>
+<p>Note that Node I doesn’t change its position ever, it just stays put relative to the rotation. The Node G’s former left node, Node H does change; it becomes the right child of Node G’s “new” left node. If Node H were to have subtrees, those subtrees would not need to be changed.</p>
+<p>Note that our new balance factor for Node G is -1 and Node C is +1. These are now within an acceptable range for our AVL tree constraints.</p>
+<hr>
+<h2 id="final-algorithm">Final Algorithm:</h2>
+<p>Now that we know the steps we need to take, let’s write down our algorithm in a cleaner way.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Algorithm for a right rotation around Node<sub>C</sub></th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>1. Node<sub>A</sub>.rightChild = Node<sub>C</sub>.rightChild</td>
+			</tr>
+			<tr>
+					<td>2. Node<sub>C</sub>.rightChild = Node<sub>G</sub>.rightChild</td>
+			</tr>
+			<tr>
+					<td>3. Node<sub>G</sub>.leftChild = Node<sub>C</sub></td>
+			</tr>
+	</tbody>
+</table>
+<h4 id="table-1-the-algorithm-for-a-left-rotation-based-on-our-tree-above">Table 1: The algorithm for a left rotation based on our tree above.</h4>
+<p>Since we just performed a left rotation, we can now infer the steps for a right rotation. Let’s start with a slightly different AVL Tree (which, with the correct values, could also be a heap! <sup id="fnref:8"><a href="#fn:8" class="footnote-ref" role="doc-noteref">8</a></sup>).</p>
+<p><img src="../images/tree-rotations/figure5.png" alt="Figure 5"></p>
+<h4 id="figure-5-a-brand-new-avl-tree-ooooooo">Figure 5: A brand new AVL tree, oOoOoOo…</h4>
+<p>Let’s pretend we removed Node E. This would change our balance factor for Node B to -2 <sup id="fnref:9"><a href="#fn:9" class="footnote-ref" role="doc-noteref">9</a></sup>. In order to fix this, we would need to do a rightward rotation around Node B. After doing so, Node B’s balance factor will be 0, with Node D’s balance factor becoming +1.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Algorithm for a right rotation around Node<sub>B</sub></th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>1. Node<sub>A</sub>.leftChild = Node<sub>B</sub>.leftChild</td>
+			</tr>
+			<tr>
+					<td>2. Node<sub>B</sub>.leftChild = Node<sub>D</sub>.rightChild</td>
+			</tr>
+			<tr>
+					<td>3. Node<sub>D</sub>.rightChild = Node<sub>B</sub></td>
+			</tr>
+	</tbody>
+</table>
+<h4 id="table-2-the-algorithm-for-a-right-rotation-based-on-our-tree-above">Table 2: The algorithm for a right rotation based on our tree above.</h4>
+<p>That’s all there is to it! I recommend practicing drawing your own tree with different balance factors, then removing or adding a node, and trying to use a rotation to balance your tree. It’s good practice that will help you visualize the process. Until next time!</p>
+<hr>
+<h3 id="sources--side-notes">Sources &amp; Side Notes:</h3>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p><a href="https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1228/lectures/22-bst/Lecture22.pdf">Stanford’s BST Lecture Slides</a>.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p><a href="https://web2.qatar.cmu.edu/cs/15121/notes/bst/"><del>CMU’s BST Notes</del></a>.&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:3">
+<p><a href="https://cse.buffalo.edu/courses/cse250/2026-sp/slides/lec25.pdf">UB’s BST Lecture Slides</a>.&#160;<a href="#fnref:3" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:4">
+<p><a href="https://web.stanford.edu/class/archive/cs/cs106x/cs106x.1174/lectures/20-BinarySearchTrees/20-BinarySearchTrees.pdf">Stanford’s AVL Lecture Slides</a>.&#160;<a href="#fnref:4" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:5">
+<p><a href="https://www.cs.usfca.edu/~galles/visualization/AVLtree.html">AVL Tree Visualizer</a>.&#160;<a href="#fnref:5" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:6">
+<p><a href="https://www.geeksforgeeks.org/dsa/red-black-tree-vs-avl-tree/">AVL vs. Red Black Trees</a>.&#160;<a href="#fnref:6" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:7">
+<p><a href="https://cse.buffalo.edu/courses/cse250/2026-sp/slides/lec27.pdf">UB’s Tree Rotation Lecture Slides</a>.&#160;<a href="#fnref:7" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:8">
+<p><a href="http://algosaur.us/data-structures-basics/#non-n00b">Algosaurus - Heaps</a>, Please note that you <strong>shouldn’t do tree rotations on heaps</strong>, they’ll break the structure of a heap. Please.&#160;<a href="#fnref:8" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:9">
+<p>Removing Node E doesn’t affect Node A’s balance factor because the height of its children never changes.&#160;<a href="#fnref:9" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+
+</main>
+
+  <footer>
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/katex/dist/katex.min.css">
+<script src="//cdn.jsdelivr.net/npm/@xiee/utils/js/math-code.min.js" defer></script>
+<script src="//cdn.jsdelivr.net/npm/katex/dist/katex.min.js" defer></script>
+<script src="//cdn.jsdelivr.net/npm/katex/dist/contrib/auto-render.min.js" defer></script>
+<script src="//cdn.jsdelivr.net/npm/@xiee/utils/js/render-katex.js" defer></script>
+
+<script src="//cdn.jsdelivr.net/npm/@xiee/utils/js/center-img.min.js" defer></script>
+  
+  <hr/>
+  This <a href="https://gohugo.io/">Hugo</a> theme is <a href="https://github.com/yihui/hugo-xmin/tree/master">XMin</a> © <a href="https://yihui.org">Yihui Xie</a> 2017 &ndash; 2026
+  
+  </footer>
+  </body>
+</html>
+
