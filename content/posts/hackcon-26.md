@@ -6,6 +6,7 @@ title = 'MLH Hackcon 2026'
 weight = 9
 +++
 ![MLH-Hackcon26-Cover](../images/hackcon-26/mlh-hackcon-26-cover.jpeg)
+[This post is also available to read on my Substack.](https://substack.com/home/post/p-230333736)
 Earlier this year, I had the pleasure of attending Major League Hacking's [Hackcon](https://hackcon.mlh.com/), a conference centered around hackathons and their organizers that allows them to network with and learn from each other. It was a 3-day event held at Camp Pontiac in New York. There were students and organizers from all over the country, and I'm extremely grateful to have met such a passionate and talented group of people. Friday Aug 21st, Day 1, was reserved for travel and orientation, and there were no talks held this day. This was also when check-in and team-building events were held. Saturday Aug 22nd, Day 2, was the day where most of the talks were held. Sunday Aug 23rd, Day 3, was when the closing ceremony was held and when all the attendees went home.
 It's no secret that I help organize [UB Hacking](https://ubh.ac/) (as a food lead), so I was excited to go, even though we found out about the event last minute. I wanted to take a moment and share some of the information that I learned, in the hopes that it can be used as a reference for others. 
 I also "live-tooted" the event on my mastodon, and the threads are available here for [Day 1](https://amperesdaemon.io/@ginadotexe/117136858597775118), [Day 2](https://amperesdaemon.io/@ginadotexe/117139432431032829), and [Day 3](https://amperesdaemon.io/@ginadotexe/117145485420025311).
