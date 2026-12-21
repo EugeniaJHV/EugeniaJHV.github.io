@@ -1,6 +1,6 @@
 +++
 date = '2026-04-03T04:03:17-05:00'
-draft = true
+draft = false
 title = "Gina's Declassified: Tree Rotations"
 tags = ["CSE250", "Data Structures", "Tree Rotations"]
 categories = ["CSE250", "Gina's Declassified"]

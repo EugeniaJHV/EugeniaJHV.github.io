@@ -1,6 +1,6 @@
 +++
 date = '2026-04-03T04:03:17-05:00'
-draft = true
+draft = false
 title = 'The Cse 250 Search Algorithms Video'
 tags = ["CSE250", "Data Structures","Video", "Search Algorithms"]
 categories = ["CSE250", "Gina's Declassified"]
