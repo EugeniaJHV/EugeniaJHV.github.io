@@ -11,7 +11,7 @@ Hello all, my name is Eugenia, and I'm currently a student at The University at 
 
 In my free time I work on creative projects which include animation, drawing, and writing. Sometimes I go in depth into my creative processes and inspirations. You can find a link to my creative work in the menu bar above.  
 
-As of right now, I'm doing a co-op with L3Harris Technologies in Test Engineering.
+As of right now, I'm doing a co-op with L3Harris Technologies in Test Engineering. I'll be returning to The University at Buffalo in August 2027.
 
 ---
 
