@@ -13,14 +13,24 @@ url = ""
 weight = 1
 
 [[menu.main]]
-name = "About"
+name = "Resume"
 url = "about/"
 weight = 2
 
 [[menu.main]]
+name = "Posts"
+url = "posts/"
+weight = 3
+
+[[menu.main]]
 name = "Tags"
 url = "tags/"
-weight = 3
+weight = 4
+
+[[menu.main]]
+name = "Art"
+url = "https://ginadotexe.blog"
+weight = 5
 
 [[menu.main]]
 name = "Subscribe"
