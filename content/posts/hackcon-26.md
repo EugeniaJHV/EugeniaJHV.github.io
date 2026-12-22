@@ -6,7 +6,7 @@ title = 'MLH Hackcon 2026'
 weight = 9
 +++
 ![MLH-Hackcon26-Cover](../images/hackcon-26/mlh-hackcon-26-cover.jpeg)
-[This post is also available to read on my Substack.](https://substack.com/home/post/p-230333736)
+[This post is also available to read on my Substack.](https://substack.com/home/post/p-230333736)\
 Earlier this year, I had the pleasure of attending Major League Hacking's [Hackcon](https://hackcon.mlh.com/), a conference centered around hackathons and their organizers that allows them to network with and learn from each other. It was a 3-day event held at Camp Pontiac in New York. There were students and organizers from all over the country, and I'm extremely grateful to have met such a passionate and talented group of people. Friday Aug 21st, Day 1, was reserved for travel and orientation, and there were no talks held this day. This was also when check-in and team-building events were held. Saturday Aug 22nd, Day 2, was the day where most of the talks were held. Sunday Aug 23rd, Day 3, was when the closing ceremony was held and when all the attendees went home.
 It's no secret that I help organize [UB Hacking](https://ubh.ac/) (as a food lead), so I was excited to go, even though we found out about the event last minute. I wanted to take a moment and share some of the information that I learned, in the hopes that it can be used as a reference for others. 
 I also "live-tooted" the event on my mastodon, and the threads are available here for [Day 1](https://amperesdaemon.io/@ginadotexe/117136858597775118), [Day 2](https://amperesdaemon.io/@ginadotexe/117139432431032829), and [Day 3](https://amperesdaemon.io/@ginadotexe/117145485420025311).
@@ -52,8 +52,8 @@ AI doesn’t always need to be used though.
 	- Have established points of contact for the day of the event: make sure they are taken care of and that they always have someone to talk to. \
 	**DO NOT FORGET ABOUT THEM**
 7. Relationship Management
-	- Day of: snack visits, sponsor gifts, make people WANT to come on their days off, these employees aren’t being paid by their job to be there
-Be as professional as possible!
+	- Day of: snack visits, sponsor gifts, make people WANT to come on their days off, these employees aren’t being paid by their job to be there.
+	- Be as professional as possible!
 
 ### 2. Let's Find Your People (Hiring Leads), Wallace Tang
 Hacks are only as strong as the people who manage it.
@@ -198,11 +198,14 @@ Their 2025 hackathon had less people than 2024. If attendance keeps declining, t
 What could’ve gone wrong? 
 - People could’ve gone to other hackathons in the area 
 - Maybe friends of friends didn’t go, the event admitted too few participants
+
 Solutions: 
 - Talk to other hackathon organizers that are hosting their events on the same day 
 - Accept teams of people, instead of focusing solely on individual applicants
-When looking at their data, they noticed that 70% of applicants accepted the RSVP to the hackathon, and 70% of people that RSVP'd actually attend. So with an estimated 2040 applicants, roughly 1438 will RSVP, and roughly  1000 people will attend. \
-It's important to use your hackathon's data to analyze attendance information in this way that way you can predict future attendance rates.
+	- When looking at their data, they noticed that 70% of applicants accepted the RSVP to the hackathon, and 70% of people that RSVP'd actually attend
+	- So with an estimated 2040 applicants, roughly 1438 will RSVP, and roughly  1000 people will attend
+	
+It's important to use your hackathon's data to analyze attendance information in this way, that way you can predict future attendance rates.
 ******
 ## Organizing your Organizers, Kris Yun
 In order to run a hackathon, it’s a good idea to **reflect broadly**: attend different hackathons, talk with leaders and mentors, and talk with your team. What’s obvious to you isn’t always obvious to everyone else. Learning and communicating is always a moving game.
