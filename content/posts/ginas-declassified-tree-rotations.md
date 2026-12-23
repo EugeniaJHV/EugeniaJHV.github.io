@@ -6,6 +6,8 @@ tags = ["CSE250", "Data Structures", "Tree Rotations", "Gina's Declassified"]
 weight = 10
 +++
 ![Gina's Declassified: CS Survival Guide](../images/ginas-declassified-assets/CS-survival-guide.png)
+Edit 12/23/26: There's a [part 2 available here](../tree-rotations-part-2).
+
 Every semester, without fail, I get dozens of questions about tree rotations. It gets confusing to keep track of the direction of the rotation and the steps to reorganize the tree afterwards. It doesn’t help that we don’t spend too much time covering it in class either. This post seeks to make understanding tree rotations, their uses, and their algorithms just a little bit easier!
 
 This post assumes familiarity with Binary Search Trees [^1] [^2] [^3] and AVL constraints [^4] [^5]. If you’re unfamiliar with either, then I recommend brushing up on those concepts before jumping into tree rotations. Before we start, it’s important to note that tree rotations happen sparingly, and you’d only perform a rotation if a subtree is unbalanced. Otherwise, if your tree is balanced, there’s no reason to do a tree rotation, and doing so might actually cause more problems. With that out of the way, let’s get started!
