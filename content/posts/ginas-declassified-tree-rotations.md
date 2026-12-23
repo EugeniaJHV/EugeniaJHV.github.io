@@ -6,7 +6,7 @@ tags = ["CSE250", "Data Structures", "Tree Rotations", "Gina's Declassified"]
 weight = 10
 +++
 ![Gina's Declassified: CS Survival Guide](../images/ginas-declassified-assets/CS-survival-guide.png)
-Edit 12/23/26: There's a [part 2 available here](../tree-rotations-part-2).
+Edit 12/23/2026: There's a [part 2 available here](../tree-rotations-part-2). Also found a new link for Algosaur.us.
 
 Every semester, without fail, I get dozens of questions about tree rotations. It gets confusing to keep track of the direction of the rotation and the steps to reorganize the tree afterwards. It doesn’t help that we don’t spend too much time covering it in class either. This post seeks to make understanding tree rotations, their uses, and their algorithms just a little bit easier!
 
@@ -86,6 +86,6 @@ That’s all there is to it! I recommend practicing drawing your own tree with d
 
 [^7]: [UB’s Tree Rotation Lecture Slides](https://cse.buffalo.edu/courses/cse250/2026-sp/slides/lec27.pdf).
 
-[^8]: [Algosaurus - Heaps](http://algosaur.us/data-structures-basics/#non-n00b), Please note that you __shouldn’t do tree rotations on heaps__, they’ll break the structure of a heap. Please.
+[^8]: [Algosaurus - Heaps](https://web.archive.org/web/20260719210759/http://algosaur.us/data-structures-basics/), Please note that you __shouldn’t do tree rotations on heaps__, they’ll break the structure of a heap. Please.
 
 [^9]: Removing Node E doesn’t affect Node A’s balance factor because the height of its children never changes.
